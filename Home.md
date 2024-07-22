@@ -21,4 +21,4 @@ Welcome to the DialogueSearchSystem wiki!
 
 Чт-Пт:
 
-4. Реализовать базовый вариант dynamic-CS-модуля.
+9. Реализовать базовый вариант dynamic-CS-модуля.
